@@ -10,7 +10,7 @@ AAAI Conference on Artificial Intelligence (AAAI-27)
 
 <p>
 <img src="https://img.shields.io/badge/Paper-Coming%20Soon-lightgrey.svg" alt="Paper: coming soon">
-<img src="https://img.shields.io/badge/Project%20Page-Coming%20Soon-lightgrey.svg" alt="Project page: coming soon">
+<a href="#"><img src="https://img.shields.io/badge/Project%20Page-ObjectFX-blue.svg" alt="Project page"></a>
 </p>
 
 </div>
