@@ -1,0 +1,14 @@
+torch>=2.1.0
+torchvision
+diffusers==0.30.3
+transformers>=4.40.0
+peft>=0.10.0
+safetensors
+accelerate
+Pillow
+numpy
+scipy
+opencv-python
+lpips
+tqdm
+PyYAML

@@ -1,0 +1,34 @@
+model:
+  flux_path:  /models/flux1-dev
+  lora_rank:  16
+  lora_alpha: 16
+
+data:
+  manifest_paths:
+    - /datasets/OBER/manifest.json
+    - /datasets/DESOBAv2/manifest.json
+    - /datasets/DEROBA/manifest.json
+    - /datasets/ORIDA_processed/manifest_shadow.json
+  size:        512
+  batch_size:  1
+  num_workers: 4
+
+training:
+  max_steps:    200000
+  lr:           0.0001
+  weight_decay: 0.01
+  grad_clip:    1.0
+  bpf_every:    5
+  log_every:    100
+  save_every:   5000
+
+loss:
+  lambda_obj:    2.0
+  lambda_effect: 1.5
+  lambda_bg:     0.1
+  lambda_field:  1.0
+  lambda_bpf:    0.2
+  use_bpf:       true
+
+output:
+  save_dir: /checkpoints/objectfx_v1
