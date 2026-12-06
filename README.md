@@ -4,7 +4,7 @@
 
 <p>
 <b>Waqas Ahmed</b> and <b>Ferdous Sohel</b><br>
-School of Information Technology, Murdoch University<br>
+School of Information Technology, Murdoch University, Australia<br>
 AAAI Conference on Artificial Intelligence (AAAI-27)
 </p>
 
