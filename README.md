@@ -2,11 +2,16 @@
 
 <h1>ObjectFX: Object-Effect Routing in MMDiT for Realistic Image Compositing</h1>
 
-**Waqas Ahmed** and **Ferdous Sohel**
-
-School of Information Technology, Murdoch University
-
+<p>
+<b>Waqas Ahmed</b> and <b>Ferdous Sohel</b><br>
+School of Information Technology, Murdoch University<br>
 AAAI Conference on Artificial Intelligence (AAAI-27)
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Paper-Coming%20Soon-lightgrey.svg" alt="Paper: coming soon">
+<img src="https://img.shields.io/badge/Project%20Page-Coming%20Soon-lightgrey.svg" alt="Project page: coming soon">
+</p>
 
 </div>
 
