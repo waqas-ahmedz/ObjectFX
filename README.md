@@ -55,12 +55,6 @@ pip install -r requirements.txt
 
 ---
 
-## Pretrained Weights
-
-Download [FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) and the ObjectFX checkpoint (link coming soon).
-
----
-
 ## Inference
 
 Set the paths at the top of `tools/inference.py`:
